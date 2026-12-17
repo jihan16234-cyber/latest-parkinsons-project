@@ -1,1 +1,1 @@
-# latest-parkinsons-project
+# parkinson-app2
